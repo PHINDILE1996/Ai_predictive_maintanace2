@@ -1,0 +1,5 @@
+{
+  "name": "AI Predictive Maintenance Dashboard",
+  "description": "An AI-driven dashboard for the manufacturing industry that monitors machinery using simulated sensor data, applies AI to detect anomalies, predict failures, and provides actionable maintenance insights to reduce downtime and operational costs.",
+  "requestFramePermissions": []
+}
